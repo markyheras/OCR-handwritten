@@ -98,14 +98,14 @@ This repository is released under the MIT License (see `LICENSE`). GitHub's **Ci
 
 If you use this code or data, please cite:
 
-Perez, K. P., & Talirongan, F. J. B. (2026). Effect of image preprocessing on OCR accuracy of handwritten student identifiers: A comparison of Tesseract, EasyOCR and PaddleOCR. [Venue].
+Perez, K. P., & Talirongan, F. J. B. (2026). Effect of image preprocessing on OCR accuracy of handwritten student identifiers: A comparison of Tesseract, EasyOCR and PaddleOCR. Burapha Science Journal.
 
 ```bibtex
 @article{PerezTalirongan2026,
   title   = {Effect of Image Preprocessing on OCR Accuracy of Handwritten Student Identifiers:
              A Comparison of Tesseract, EasyOCR and PaddleOCR},
   author  = {Perez, Kenneth P. and Talirongan, Florence Jean B.},
-  journal = {[Venue]},
+  journal = {Burapha Science Journal},
   year    = {2026}
 }
 ```
